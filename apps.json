@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 1,
+  "sequence": 2,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -11,7 +11,7 @@
       "android": {
         "package": "ch.asubuilds.updately",
         "certSha256": [
-          "46a86c6493a7dcea240c2f65b897c82a963ada107f68a52f66d988db1e0465fe"
+          "9035ee3ed78fdb2662a84807aacca35dba549174b7629d2155341aa12782f38e"
         ]
       },
       "windows": null
