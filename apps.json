@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 5,
+  "sequence": 6,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -14,7 +14,9 @@
           "9035ee3ed78fdb2662a84807aacca35dba549174b7629d2155341aa12782f38e"
         ]
       },
-      "windows": null
+      "windows": {
+        "exe": "updately.exe"
+      }
     },
     {
       "id": "notizly",
