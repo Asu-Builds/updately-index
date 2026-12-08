@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 6,
+  "sequence": 7,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -30,6 +30,16 @@
         ]
       },
       "windows": null
+    },
+    {
+      "id": "scratchly",
+      "name": "Scratchly",
+      "description": "Schnellnotiz-App für Windows (Notizblatt)",
+      "releasesRepo": "Asu-Builds/scratchly-releases",
+      "android": null,
+      "windows": {
+        "exe": "notizblatt.exe"
+      }
     }
   ]
 }
