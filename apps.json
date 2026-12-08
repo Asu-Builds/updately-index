@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 4,
+  "sequence": 5,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -23,19 +23,6 @@
       "releasesRepo": "Asu-Builds/notizly-releases",
       "android": {
         "package": "com.example.notizly",
-        "certSha256": [
-          "fc2b8bd4528ca094a844dbb6fcbdd3c28c24e3b9748143782a4500c345f2576d"
-        ]
-      },
-      "windows": null
-    },
-    {
-      "id": "ruderjahr",
-      "name": "RuderJahr",
-      "description": "Ruder-Fahrtenbuch",
-      "releasesRepo": "Asu-Builds/ruderjahr-releases",
-      "android": {
-        "package": "ch.ruderjahr",
         "certSha256": [
           "fc2b8bd4528ca094a844dbb6fcbdd3c28c24e3b9748143782a4500c345f2576d"
         ]
