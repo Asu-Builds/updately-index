@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 10,
+  "sequence": 11,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -73,6 +73,19 @@
         "package": "ch.zuegli.spiel",
         "certSha256": [
           "0eeee97cf5cdd4ae9adb805f779f6650d70cc229f1f40f711ee1a6ebde3a1954"
+        ]
+      },
+      "windows": null
+    },
+    {
+      "id": "zeitly",
+      "name": "Zeitly",
+      "description": "Kalender, Aufgaben und Geburtstage, offline",
+      "releasesRepo": "Asu-Builds/zeitly-releases",
+      "android": {
+        "package": "com.example.zeitly",
+        "certSha256": [
+          "fc2b8bd4528ca094a844dbb6fcbdd3c28c24e3b9748143782a4500c345f2576d"
         ]
       },
       "windows": null
