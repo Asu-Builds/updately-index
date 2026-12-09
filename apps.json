@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 9,
+  "sequence": 10,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -63,6 +63,19 @@
       "windows": {
         "exe": "textly.exe"
       }
+    },
+    {
+      "id": "zuegli",
+      "name": "Zügli",
+      "description": "Lernspiel",
+      "releasesRepo": "Asu-Builds/zuegli-releases",
+      "android": {
+        "package": "ch.zuegli.spiel",
+        "certSha256": [
+          "0eeee97cf5cdd4ae9adb805f779f6650d70cc229f1f40f711ee1a6ebde3a1954"
+        ]
+      },
+      "windows": null
     }
   ]
 }
