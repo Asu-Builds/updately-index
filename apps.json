@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 8,
+  "sequence": 9,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -53,6 +53,16 @@
         ]
       },
       "windows": null
+    },
+    {
+      "id": "textly",
+      "name": "Textly",
+      "description": "Einladungen, Flyer, Briefe und Programme",
+      "releasesRepo": "Asu-Builds/textly-releases",
+      "android": null,
+      "windows": {
+        "exe": "textly.exe"
+      }
     }
   ]
 }
