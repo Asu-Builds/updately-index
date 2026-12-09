@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 7,
+  "sequence": 8,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -40,6 +40,19 @@
       "windows": {
         "exe": "notizblatt.exe"
       }
+    },
+    {
+      "id": "coachly",
+      "name": "Coachly",
+      "description": "Training aufzeichnen und tägliche Empfehlung",
+      "releasesRepo": "Asu-Builds/coachly-releases",
+      "android": {
+        "package": "ch.coachly",
+        "certSha256": [
+          "fc2b8bd4528ca094a844dbb6fcbdd3c28c24e3b9748143782a4500c345f2576d"
+        ]
+      },
+      "windows": null
     }
   ]
 }
