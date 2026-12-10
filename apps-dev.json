@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 2,
+  "sequence": 3,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -15,6 +15,16 @@
         ]
       },
       "windows": null
+    },
+    {
+      "id": "applaunchy",
+      "name": "AppLaunchy",
+      "description": "App-Starter für Windows, offline",
+      "releasesRepo": "Asu-Builds/applaunchy-releases",
+      "android": null,
+      "windows": {
+        "exe": "applaunchy.exe"
+      }
     }
   ]
 }
