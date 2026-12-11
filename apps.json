@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 14,
+  "sequence": 15,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -135,6 +135,16 @@
         ]
       },
       "windows": null
+    },
+    {
+      "id": "phoetely",
+      "name": "Phötely",
+      "description": "Fotos und Videos durchsehen und aufräumen, lokal und privat",
+      "releasesRepo": "Asu-Builds/phoetely-releases",
+      "android": null,
+      "windows": {
+        "exe": "phoetely.exe"
+      }
     }
   ]
 }
