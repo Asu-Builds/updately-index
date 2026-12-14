@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 15,
+  "sequence": 16,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -145,6 +145,19 @@
       "windows": {
         "exe": "phoetely.exe"
       }
+    },
+    {
+      "id": "phoetely_send",
+      "name": "Phötely-Send",
+      "description": "Fotos und Videos vom Handy an Phötely auf dem PC senden",
+      "releasesRepo": "Asu-Builds/phoetely-send-releases",
+      "android": {
+        "package": "ch.asubuilds.phoetely_send",
+        "certSha256": [
+          "fc2b8bd4528ca094a844dbb6fcbdd3c28c24e3b9748143782a4500c345f2576d"
+        ]
+      },
+      "windows": null
     }
   ]
 }
