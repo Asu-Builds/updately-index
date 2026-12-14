@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 16,
+  "sequence": 17,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -126,7 +126,7 @@
     {
       "id": "obergoms_app",
       "name": "Obergoms",
-      "description": "Infos zur Region Obergoms: Läden, Restaurants, Wetter, Notizen, Kalender",
+      "description": "Infos zur Region Obergoms: Läden, Restaurants, Wetter, Loipen, Notizen, Kalender",
       "releasesRepo": "Asu-Builds/obergoms_app-releases",
       "android": {
         "package": "com.example.obergoms_app",
