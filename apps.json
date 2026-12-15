@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 17,
+  "sequence": 18,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -158,6 +158,16 @@
         ]
       },
       "windows": null
+    },
+    {
+      "id": "dokumently",
+      "name": "Dokumently",
+      "description": "Dokumente ablegen, finden und an Fristen erinnern, lokal und privat",
+      "releasesRepo": "Asu-Builds/dokumently-releases",
+      "android": null,
+      "windows": {
+        "exe": "dokumently.exe"
+      }
     }
   ]
 }
