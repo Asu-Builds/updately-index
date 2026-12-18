@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 18,
+  "sequence": 19,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -167,6 +167,16 @@
       "android": null,
       "windows": {
         "exe": "dokumently.exe"
+      }
+    },
+    {
+      "id": "mdly",
+      "name": "mdly",
+      "description": "Markdown-Dateien ansehen und bearbeiten, offline",
+      "releasesRepo": "Asu-Builds/mdly-releases",
+      "android": null,
+      "windows": {
+        "exe": "mdly.exe"
       }
     }
   ]
