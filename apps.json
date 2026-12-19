@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 21,
+  "sequence": 22,
   "minUpdatelyBuild": 1,
   "apps": [
     {
@@ -206,6 +206,24 @@
         ]
       },
       "windows": null
+    },
+    {
+      "id": "inboxly",
+      "name": "Inboxly",
+      "description": "Fragmente sammeln (Alt+C) und später ablegen, offline",
+      "releasesRepo": "Asu-Builds/inboxly-releases",
+      "android": null,
+      "windows": {
+        "exe": "inboxly.exe",
+        "quitArgs": [
+          "--quit"
+        ],
+        "restartAfterUpdate": true,
+        "autostartValue": "Inboxly",
+        "shortcutArgs": [
+          "--show"
+        ]
+      }
     }
   ]
 }
